@@ -12,3 +12,5 @@ b1.pack(side="left", padx=10)
 
 b2=tk.Button(frame_pulsanti, text="annulla")
 b2.pack(side="left", padx=10)
+
+root.mainloop()
