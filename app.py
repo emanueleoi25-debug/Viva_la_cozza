@@ -1,28 +1,29 @@
-#Interfaccie garfiche
+#GUI
 
 import tkinter as tk
 
-def saluta():
-    print("Devetak ESPLODI")
 
-def ohyes():
-    print("Mattia gay")
-
-def mostra():
-    testo=input_testo.get()
-    etichetta.config(text=testo)
+def calcola():
+    num1=int(input1.get())
+    num2=int(input2.get())
+    ris=num1 + num2
+    etichetta.config(text=ris)
 
 
 root = tk.Tk()   #Crea un oggetto con il construttare della libreria 
 root.title("Pulsante")
 
-etichetta=tk.Label(root, text="Scrivi qualcosa e premi il pulsante")
-etichetta.pack(padx=20, pady=10)
+etichetta=tk.Label(root, text="Inserisci due numeri da sommare")   #
+etichetta.pack(padx=20, pady=10) #i parametri sono la posizione in pixel in coordinate X,Y
 
-input_testo=tk.Entry(root)
-input_testo.pack(padx=20, pady=5)
+input1=tk.Entry(root)
+input1.pack(padx=20, pady=10) #Entry funziona come Input
 
-bottone = tk.Button(root, text="Mostra testo", command=mostra)
+input2=tk.Entry(root)
+input2.pack(padx=20, pady=10)
+
+
+bottone = tk.Button(root, text="Mostra testo", command=calcola)
 bottone.pack()  #Mostra il pulsante nella finestra
 
 # bottone2 = tk.Button(root, text="Oh Yes daddy click me!!!", command=ohyes)
