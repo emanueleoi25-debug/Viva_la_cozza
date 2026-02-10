@@ -4,14 +4,10 @@ import tkinter as tk
 
 
 def calcola():
-    try:
-        num1=int(input1.get())
-        num2=int(input2.get())
-        ris= num1 + num2
-        etichetta.config(text=ris, fg="blue")
-
-    except ValueError:
-        print("Inserisci dei cazzo di numeri coglione!!")
+    num1=int(input1.get())
+    num2=int(input2.get())
+    ris=num1 + num2
+    etichetta.config(text=ris)
 
 
 root = tk.Tk()   #Crea un oggetto con il construttare della libreria 
